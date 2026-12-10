@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sujanpurkait.github.io/DevTools-Hub/sitemap.xml

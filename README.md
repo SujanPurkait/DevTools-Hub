@@ -1,12 +1,14 @@
 # 🛠️ DevTools Hub
 
-**16 free developer tools in one page — 100% private, everything runs in your browser.**
+**27 free developer tools in one page — 100% private, everything runs in your browser.**
 
 [![Live Demo](https://img.shields.io/badge/▶_Live_Demo-Open_DevTools_Hub-f5c451?style=for-the-badge)](https://sujanpurkait.github.io/DevTools-Hub/)
 [![GitHub stars](https://img.shields.io/github/stars/SujanPurkait/DevTools-Hub?style=for-the-badge&color=f5c451)](https://github.com/SujanPurkait/DevTools-Hub/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 ![No Backend](https://img.shields.io/badge/Backend-None-success?style=for-the-badge)
 ![Privacy](https://img.shields.io/badge/Privacy-100%25_Client--Side-green?style=for-the-badge)
+![Tools](https://img.shields.io/badge/Tools-27-f5c451?style=for-the-badge)
+![PWA](https://img.shields.io/badge/PWA-Offline_Ready-38bdf8?style=for-the-badge)
 
 > 🔒 **Your data never leaves your device.** No sign-up, no tracking, no server. Just open and use.
 
@@ -30,8 +32,19 @@
 | 📄 **Lorem Ipsum** | Placeholder text generator |
 | 🔢 **Number Base Converter** | Decimal ⇄ binary / octal / hex |
 | 🖼️ **Image Compressor** | Compress & resize images locally |
+| 📘 **Markdown Preview** | Live Markdown → HTML preview, copy HTML |
+| 🌈 **CSS Gradient Generator** | Visual linear-gradient builder |
+| 🌫️ **Box-Shadow Generator** | Visual shadow designer |
+| ⭐ **Favicon Generator** | Emoji/letter → favicon PNG + HTML snippet |
+| 🏷️ **Meta Tag Generator** | SEO + Open Graph + Twitter tags |
+| 🐌 **Slug Generator** | Title → clean URL slug |
+| 🔀 **Text Diff Checker** | Line-by-line text comparison |
+| ⏲️ **Cron Explainer** | Cron schedule in plain English |
+| 🌐 **IP / Subnet Calculator** | Network, broadcast & host range from CIDR |
+| 📐 **Unit Converter** | Length, weight, temperature, data size |
+| 💰 **EMI & BMI Calculator** | Loan EMI + body-mass index |
 
-Plus: 🔍 instant tool search, 📋 one-click copy everywhere, 📱 fully mobile responsive, 🌙 premium dark UI.
+Plus: 🔍 instant tool search (press `/`), ⭐ favorites (saved on your device), 🌙/☀️ dark & light themes, 🔗 share buttons, 📲 installable PWA that works **offline**, 📋 one-click copy everywhere, 📱 fully mobile responsive.
 
 ## 🚀 Use it
 
